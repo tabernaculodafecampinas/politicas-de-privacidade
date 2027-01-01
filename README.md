@@ -9,7 +9,7 @@ Esta Política de Privacidade descreve como coletamos, usamos e protegemos as in
 ### 1. Informações que Coletamos
 
 **1.1 Informações de Conta**
-Quando você opta por fazer login no aplicativo (através do Google Sign-In ou outros métodos de autenticação), coletamos as seguintes informações:
+Quando você opta por fazer login no aplicativo (com uma conta Google ou Apple), coletamos as seguintes informações:
 - Nome e endereço de e-mail associados à sua conta
 - Foto de perfil (se disponível)
 - Identificador único da conta para autenticação
@@ -21,17 +21,26 @@ Quando você está autenticado, coletamos e armazenamos:
 - Conteúdos marcados como favoritos (hinos, pregações, playlists)
 - Progresso de leitura no plano bíblico diário
 - Capítulos e passagens bíblicas marcados como concluídos
-- Estatísticas pessoais de leitura (dias completados, sequência de dias)
+- Estatísticas pessoais de leitura (dias lidos, sequência de dias e pontos)
+- Personagem bíblico escolhido para acompanhar sua leitura
+- Pessoas com quem você compartilha a jornada de leitura
 
 Estas informações são armazenadas em nossos servidores para permitir sincronização entre seus dispositivos.
 
-**1.3 Dados de Uso (Informações Anônimas)**
-Podemos coletar dados anônimos enquanto você navega e utiliza as funcionalidades do App, tais como:
-- Estatísticas de uso do App (por exemplo, tempo de reprodução de áudios, sessões de leitura bíblica)
-- Dados agregados ou anônimos que não permitem identificação pessoal
+**1.3 Dados de Uso**
+Coletamos dados sobre como você navega e utiliza as funcionalidades do App, tais como:
+- Estatísticas de uso do App (por exemplo, tempo de reprodução de áudios e sessões de leitura bíblica)
+- Telas visitadas, recursos utilizados e buscas feitas no App
+- Informações do aparelho, identificador da instalação do App e erros que acontecem durante o uso
+- Localização aproximada (país, estado e cidade), estimada pela conexão de internet. Não usamos o GPS
+
+Quando você está autenticado, esses dados podem ser associados a um identificador da sua conta, para que possamos entender como o App é usado entre os seus dispositivos. Esse identificador não contém seu nome nem seu e-mail. O processamento é feito pelo Google Analytics para Firebase, em nosso nome.
 
 **1.4 Cookies e Tecnologias Semelhantes**
 Nosso App pode utilizar cookies ou tecnologias semelhantes para armazenar informações no seu dispositivo (por exemplo, preferências de idioma e configurações de reprodução de áudio) visando melhorar a experiência do usuário.
+
+**1.5 Notificações**
+Se você permitir notificações, guardamos um identificador do seu aparelho para poder enviá-las. Você pode desativar as notificações quando quiser, nas configurações do aparelho.
 
 ---
 
@@ -44,7 +53,7 @@ Utilizamos suas informações de conta para:
 - Personalizar sua experiência com base em suas preferências
 
 **2.2 Sincronização de Dados**
-Quando você está autenticado, armazenamos seus favoritos e progresso de leitura em nossos servidores para:
+Quando você está autenticado, armazenamos seus favoritos, seu progresso de leitura e seu personagem em nossos servidores para:
 - Sincronizar seus dados entre diferentes dispositivos
 - Preservar seu progresso e preferências mesmo após reinstalação do App
 - Permitir que você retome sua jornada de leitura de qualquer dispositivo
@@ -58,14 +67,28 @@ Podemos usar informações de uso para entender como os usuários interagem com 
 **2.5 Comunicações Eventuais**
 Se você fornecer seus dados através do login, poderemos enviar comunicações relacionadas ao App, como atualizações de conteúdo ou novidades de funcionalidades. Você poderá optar por não receber tais comunicações a qualquer momento.
 
+**2.6 Leitura Bíblica e Ranking**
+Com os capítulos que você marca como lidos e quando os marcou, calculamos seu progresso, seus pontos, sua sequência de dias e os personagens liberados.
+
+O ranking não mostra nomes, apenas a pontuação e a quantidade de pessoas em cada posição.
+
+A equipe responsável pelo App pode consultar seu nome, e-mail e progresso para acompanhar e incentivar a leitura.
+
 ---
 
 ### 3. Compartilhamento de Informações
 
 **3.1 Prestadores de Serviço e Terceiros**
-Podemos compartilhar dados anônimos ou agregados com serviços de análise para nos ajudar a entender e melhorar o desempenho do App. Esses dados não contêm informações que identifiquem o usuário.
+Usamos o Google Analytics para Firebase para entender e melhorar o desempenho do App. Ele recebe os dados descritos no item 1.3, sem o seu nome e sem o seu e-mail. Não usamos esses dados para rastrear você em aplicativos ou sites de outras empresas.
 
-**3.2 Obrigação Legal ou Proteção de Direitos**
+**3.2 Jornada Compartilhada**
+Você pode convidar outras pessoas, por um link, para acompanharem juntas a leitura. O compartilhamento só começa quando o convite é aceito.
+
+- Quem abrir o seu convite com uma conta no App poderá ver seu nome, sua foto e seu personagem
+- Depois do aceite, cada um verá do outro o nome, a foto da conta, o personagem, a oliveira, o dia da leitura, os dias lidos e os pontos no ano
+- Qualquer um dos dois pode parar de compartilhar quando quiser, no próprio App
+
+**3.3 Obrigação Legal ou Proteção de Direitos**
 Podemos divulgar informações quando exigido por lei, ordem judicial ou se acreditarmos de boa-fé que tal ação seja necessária para cumprir uma obrigação legal ou proteger nossos direitos, segurança e propriedade, bem como a de nossos usuários.
 
 ---
@@ -76,7 +99,7 @@ Podemos divulgar informações quando exigido por lei, ordem judicial ou se acre
 Algumas informações são armazenadas localmente no seu dispositivo para funcionamento offline do App, como cache de conteúdo e preferências de reprodução.
 
 **4.2 Dados em Servidor**
-Quando você está autenticado, suas informações de conta, favoritos e progresso de leitura são armazenados em nossos servidores seguros. Utilizamos provedores de serviços confiáveis para hospedar esses dados com medidas adequadas de segurança.
+Quando você está autenticado, suas informações de conta, favoritos, progresso de leitura, personagem, pontos e conexões são armazenados em nossos servidores seguros. Utilizamos provedores de serviços confiáveis para hospedar esses dados com medidas adequadas de segurança.
 
 ---
 
@@ -84,7 +107,7 @@ Quando você está autenticado, suas informações de conta, favoritos e progres
 
 Empregamos medidas de segurança técnicas e organizacionais para proteger as informações coletadas, incluindo:
 - Criptografia de dados em trânsito (HTTPS/TLS)
-- Autenticação segura através de provedores confiáveis (Google)
+- Autenticação segura através de provedores confiáveis (Google e Apple)
 - Armazenamento seguro de dados em servidores protegidos
 - Controles de acesso e proteção contra acessos não autorizados
 
@@ -95,10 +118,10 @@ Embora nos esforcemos para proteger seus dados, nenhum método de transmissão o
 ### 6. Seus Direitos e Controle de Dados
 
 **6.1 Acesso e Atualização**
-Você pode acessar e atualizar suas informações de perfil a qualquer momento através das configurações do App.
+Seu nome, e-mail e foto vêm da conta usada para entrar no App. Para consultar ou corrigir os dados que guardamos, entre em contato conosco através dos canais informados na seção de Contato.
 
 **6.2 Exclusão de Dados**
-Você pode solicitar a exclusão de sua conta e todos os dados associados (favoritos, progresso de leitura) a qualquer momento. Para isso, entre em contato conosco através dos canais informados na seção de Contato. Após a solicitação, seus dados serão removidos de nossos servidores em até 30 dias.
+Você pode solicitar a exclusão de sua conta a qualquer momento, em Configurações, Conta, Excluir conta, ou através dos canais informados na seção de Contato. Após a solicitação, removeremos de nossos servidores, em até 30 dias, seu perfil, seus favoritos, seu progresso de leitura e suas conexões.
 
 **6.3 Desconectar Conta**
 Você pode fazer logout do App a qualquer momento. Seus dados permanecerão armazenados em nossos servidores até que você solicite a exclusão.
@@ -116,15 +139,15 @@ Manteremos as informações coletadas apenas pelo período necessário para cump
 
 ### 8. Links para Sites ou Serviços de Terceiros
 
-Nosso App utiliza serviços de autenticação de terceiros (como Google Sign-In) e pode conter links ou integrações que direcionam para nosso canal no YouTube, site oficial (tabernaculocampinas.org.br) ou outros sites. Não temos controle sobre o conteúdo ou práticas de privacidade desses sites e serviços externos e não nos responsabilizamos por suas políticas. Recomendamos que você revise a política de privacidade de cada serviço que utilizar.
+Nosso App utiliza serviços de autenticação de terceiros (Google e Apple) e pode conter links ou integrações que direcionam para nosso canal no YouTube, site oficial (tabernaculocampinas.org.br) ou outros sites. Não temos controle sobre o conteúdo ou práticas de privacidade desses sites e serviços externos e não nos responsabilizamos por suas políticas. Recomendamos que você revise a política de privacidade de cada serviço que utilizar.
 
 ---
 
 ### 9. Alterações nesta Política de Privacidade
 
-Podemos atualizar esta Política de Privacidade periodicamente. A data da última revisão será indicada no início deste documento. Quando fizermos alterações significativas, notificaremos você através do App ou por e-mail (se fornecido). Recomendamos que você revise esta política regularmente para se manter informado sobre quaisquer alterações.
+Podemos atualizar esta Política de Privacidade periodicamente. A data da última revisão será indicada no fim desta seção. Quando fizermos alterações significativas, notificaremos você através do App ou por e-mail (se fornecido). Recomendamos que você revise esta política regularmente para se manter informado sobre quaisquer alterações.
 
-**Última atualização:** Janeiro de 2026
+**Última atualização:** Janeiro de 2027
 
 ---
 
