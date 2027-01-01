@@ -42,6 +42,17 @@ Nosso App pode utilizar cookies ou tecnologias semelhantes para armazenar inform
 **1.5 Notificações**
 Se você permitir notificações, guardamos um identificador do seu aparelho para poder enviá-las. Você pode desativar as notificações quando quiser, nas configurações do aparelho.
 
+**1.6 Dados do seu Perfil**
+Você pode informar os dados abaixo. Todos são opcionais, e o aplicativo funciona normalmente sem eles.
+
+Para que usamos:
+- Nome: identificar você no aplicativo e mostrar quem você é às pessoas com quem se conectar
+- Data de nascimento: enviar uma mensagem no seu aniversário
+- Cidade e estado: saber, em números gerais, onde estão os usuários e enviar avisos da sua região
+- Sexo: direcionar você aos personagens bíblicos masculinos ou femininos na tela de escolha do personagem que acompanha a sua leitura
+
+A data de nascimento, a cidade e o sexo não são mostrados a outros usuários. Você pode alterar ou apagar esses três dados quando quiser, no próprio aplicativo. O nome pode ser alterado.
+
 ---
 
 ### 2. Como Utilizamos as Informações
@@ -68,11 +79,11 @@ Podemos usar informações de uso para entender como os usuários interagem com 
 Se você fornecer seus dados através do login, poderemos enviar comunicações relacionadas ao App, como atualizações de conteúdo ou novidades de funcionalidades. Você poderá optar por não receber tais comunicações a qualquer momento.
 
 **2.6 Leitura Bíblica e Ranking**
-Com os capítulos que você marca como lidos e quando os marcou, calculamos seu progresso, seus pontos, sua sequência de dias e os personagens liberados.
+Registramos os capítulos que você marca como lidos e quando os marcou, além do personagem que você escolheu. Com isso, calculamos seu progresso, seus pontos, sua sequência e os personagens liberados.
 
 O ranking não mostra nomes, apenas a pontuação e a quantidade de pessoas em cada posição.
 
-A equipe responsável pelo App pode consultar seu nome, e-mail e progresso para acompanhar e incentivar a leitura.
+A equipe responsável pelo aplicativo pode consultar seu nome, e-mail e progresso para acompanhar e incentivar a leitura.
 
 ---
 
@@ -81,12 +92,14 @@ A equipe responsável pelo App pode consultar seu nome, e-mail e progresso para 
 **3.1 Prestadores de Serviço e Terceiros**
 Usamos o Google Analytics para Firebase para entender e melhorar o desempenho do App. Ele recebe os dados descritos no item 1.3, sem o seu nome e sem o seu e-mail. Não usamos esses dados para rastrear você em aplicativos ou sites de outras empresas.
 
-**3.2 Jornada Compartilhada**
-Você pode convidar outras pessoas, por um link, para acompanharem juntas a leitura. O compartilhamento só começa quando o convite é aceito.
+**3.2 Conexões (Jornada Compartilhada)**
+Você pode se conectar a outras pessoas para acompanharem juntas a leitura. A conexão só existe quando a outra pessoa aceita.
 
-- Quem abrir o seu convite com uma conta no App poderá ver seu nome, sua foto e seu personagem
-- Depois do aceite, cada um verá do outro o nome, a foto da conta, o personagem, a oliveira, o dia da leitura, os dias lidos e os pontos no ano
-- Qualquer um dos dois pode parar de compartilhar quando quiser, no próprio App
+- Quem abrir o seu pedido de conexão (o link do convite) com uma conta no aplicativo verá seu nome, sua foto e seu personagem
+- Depois do aceite, vocês verão o nome, a foto, o personagem, a oliveira, o dia da leitura, os dias lidos e os pontos do ano um do outro
+- Qualquer um dos dois pode desfazer a conexão quando quiser, no próprio aplicativo
+
+A foto é a da conta usada para entrar no aplicativo.
 
 **3.3 Obrigação Legal ou Proteção de Direitos**
 Podemos divulgar informações quando exigido por lei, ordem judicial ou se acreditarmos de boa-fé que tal ação seja necessária para cumprir uma obrigação legal ou proteger nossos direitos, segurança e propriedade, bem como a de nossos usuários.
@@ -118,7 +131,7 @@ Embora nos esforcemos para proteger seus dados, nenhum método de transmissão o
 ### 6. Seus Direitos e Controle de Dados
 
 **6.1 Acesso e Atualização**
-Seu nome, e-mail e foto vêm da conta usada para entrar no App. Para consultar ou corrigir os dados que guardamos, entre em contato conosco através dos canais informados na seção de Contato.
+Seu e-mail e sua foto vêm da conta usada para entrar no App. O nome também vem dela, e pode ser alterado, assim como a data de nascimento, a cidade e o sexo, em Configurações, Conta, Seus dados. Para consultar ou corrigir os outros dados que guardamos, entre em contato conosco através dos canais informados na seção de Contato.
 
 **6.2 Exclusão de Dados**
 Você pode solicitar a exclusão de sua conta a qualquer momento, em Configurações, Conta, Excluir conta, ou através dos canais informados na seção de Contato. Após a solicitação, removeremos de nossos servidores, em até 30 dias, seu perfil, seus favoritos, seu progresso de leitura e suas conexões.
